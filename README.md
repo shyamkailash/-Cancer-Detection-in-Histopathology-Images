@@ -1,4 +1,4 @@
-# Privacy-Preserving Federated Learning for Multi-Site Cancer Detection in Histopathology Images
+## ONCOLENS - Agentic Federated Learning for Cancer Detection Using Histopathology and MLOps
 
 An end-to-end machine learning platform, distributed federated learning framework, and REST API for detecting metastatic cancer in histopathology image patches across multi-site healthcare institutions.
 
